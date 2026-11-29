@@ -5,17 +5,17 @@ Power Market Summary
 ------------------------------
 Päivittäinen markkinakatsaus:
 Pohjoismaiset sähköfutuurit liikkuivat tänään vaihtelevasti.
-Lähituote HLBY-27 -12.00 EUR/MWh (+0.45).
+Lähituote HLBY-27 -12.00 EUR/MWh (+0.00).
 
 Suurimmat nousijat:
-- HLBMFEB-27: +1.97
-- HLBMJAN-27: +1.75
-- HLBQ2-27: +0.49
+- HLBY-27: +0.00
+- HLBY-28: +0.00
+- HLBY-29: +0.00
 
 Suurimmat laskijat:
-- NSBMDEC-26: -6.48
-- NSBMJAN-27: -5.00
-- NSBMFEB-27: -3.90
+- HLBY-27: +0.00
+- HLBY-28: +0.00
+- HLBY-29: +0.00
 
 Viikkotrendi: markkina on keskimäärin laskutrendissä.
 
